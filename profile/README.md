@@ -4,7 +4,6 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
-| 16 | **MiniMax Music 3** | Suno (Pro $10 a month) | 9/10 | [MiniMax-AI/MiniMax-Music3](https://github.com/MiniMax-AI/MiniMax-Music3) |  |
 | 13 | **Kokoro** | ElevenLabs ($6 a month) | 8/10 | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) | [Short](https://www.youtube.com/shorts/EqpzeyNsHd8) |
 | 12 | **LTX** | Sora (closed in 2026) | 7/10 | [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2) | [Short](https://www.youtube.com/shorts/_EtrhrA0Ovg) |
 | 11 | **EffectCraft** | After Effects ($22.99 a month) | 8/10 | [storytold/effectcraft](https://github.com/storytold/effectcraft) | [Short](https://www.youtube.com/shorts/OSoJJNf7LOo) |
