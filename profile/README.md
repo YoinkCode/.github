@@ -4,6 +4,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
+| 18 | **Godot** | Unity (Pro $2,310 a year, Personal free under $200K) | 8/10 | [godotengine/godot](https://github.com/godotengine/godot) | [Short](https://www.youtube.com/shorts/4vmzBocUUDk) |
 | 15 | **VLC** | No paid app (5 hidden tricks) | 7/10 | [videolan/vlc](https://github.com/videolan/vlc) | [Short](https://www.youtube.com/shorts/C1PeWPD3Ksg) |
 | 14 | **Kdenlive** | Premiere Pro ($22.99 a month) | 8/10 | [KDE/kdenlive](https://github.com/KDE/kdenlive) | [Short](https://www.youtube.com/shorts/IHstf4rE1i0) |
 | 13 | **Kokoro** | ElevenLabs ($6 a month) | 8/10 | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) | [Short](https://www.youtube.com/shorts/EqpzeyNsHd8) |
