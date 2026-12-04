@@ -4,6 +4,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
+| 19 | **Luanti** | Minecraft (Java & Bedrock for PC, $29.99) | 7/10 | [luanti-org/luanti](https://github.com/luanti-org/luanti) | [Short](https://www.youtube.com/shorts/cgApFIIflkU) |
 | 18 | **Godot** | Unity (Pro $2,310 a year, Personal free under $200K) | 8/10 | [godotengine/godot](https://github.com/godotengine/godot) | [Short](https://www.youtube.com/shorts/4vmzBocUUDk) |
 | 17 | **Helium** | Chrome (free too, Google taken out) | 6/10 | [imputnet/helium](https://github.com/imputnet/helium) | [Short](https://www.youtube.com/shorts/hqdVqrqjjpI) |
 | 15 | **VLC** | No paid app (5 hidden tricks) | 7/10 | [videolan/vlc](https://github.com/videolan/vlc) | [Short](https://www.youtube.com/shorts/C1PeWPD3Ksg) |
