@@ -4,6 +4,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
+| 26 | **BiRefNet** | remove.bg (site closed Dec 1), Canva Pro ($18 a month) | 8/10 | [Background Removal Tool (free demo)](https://huggingface.co/spaces/not-lain/background-removal) | [Short](https://www.youtube.com/shorts/Q38gJwIESsk) |
 | 19 | **Luanti** | Minecraft (Java & Bedrock for PC, $29.99) | 7/10 | [luanti-org/luanti](https://github.com/luanti-org/luanti) | [Short](https://www.youtube.com/shorts/cgApFIIflkU) |
 | 18 | **Godot** | Unity (Pro $2,310 a year, Personal free under $200K) | 8/10 | [godotengine/godot](https://github.com/godotengine/godot) | [Short](https://www.youtube.com/shorts/4vmzBocUUDk) |
 | 17 | **Helium** | Chrome (free too, Google taken out) | 6/10 | [imputnet/helium](https://github.com/imputnet/helium) | [Short](https://www.youtube.com/shorts/hqdVqrqjjpI) |
