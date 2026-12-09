@@ -5,6 +5,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
 | 26 | **BiRefNet** | remove.bg (site closed Dec 1), Canva Pro ($18 a month) | 8/10 | [Background Removal Tool (free demo)](https://huggingface.co/spaces/not-lain/background-removal) | [Short](https://www.youtube.com/shorts/Q38gJwIESsk) |
+| 23 | **Adobe Premiere** | CapCut Pro ($19.99 a month) | 8/10 | [Adobe Premiere (phone app)](https://www.adobe.com/products/premiere/app.html) | [Short](https://www.youtube.com/shorts/hOuL7ZGn3-w) |
 | 22 | **Jan** | ChatGPT Plus ($20 a month) | 7/10 | [janhq/jan](https://github.com/janhq/jan) | [Short](https://www.youtube.com/shorts/rdLYH0GhyAY) |
 | 21 | **Krita** | Procreate ($12.99 once) | 8/10 | [KDE/krita](https://github.com/KDE/krita) | [Short](https://www.youtube.com/shorts/CzOTCLgR8J0) |
 | 20 | **Linux Mint** | Windows 11 Home ($139) | 8/10 | [linuxmint](https://github.com/linuxmint) | [Short](https://www.youtube.com/shorts/q8GVDuDm8Fg) |
