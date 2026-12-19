@@ -4,6 +4,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
+| 27 | **Zorin OS** | Windows 11 Home ($139) | 8/10 | [zorin.com/os/download](https://zorin.com/os/download/) | [Short](https://www.youtube.com/shorts/ONM_Y1RxhYg) |
 | 26 | **BiRefNet** | remove.bg (site closed Dec 1), Canva Pro ($18 a month) | 8/10 | [Background Removal Tool (free demo)](https://huggingface.co/spaces/not-lain/background-removal) | [Short](https://www.youtube.com/shorts/Q38gJwIESsk) |
 | 24 | **Snapseed** | Lightroom Premium (from $6.99 a month) | 8/10 | [Snapseed (phone app)](https://support.google.com/snapseed/) | [Short](https://www.youtube.com/shorts/vtKZhPJtlI4) |
 | 23 | **Adobe Premiere** | CapCut Pro ($19.99 a month) | 8/10 | [Adobe Premiere (phone app)](https://www.adobe.com/products/premiere/app.html) | [Short](https://www.youtube.com/shorts/hOuL7ZGn3-w) |
