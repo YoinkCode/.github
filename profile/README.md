@@ -4,6 +4,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
+| 29 | **Excel for the web** | desktop Excel (Microsoft 365 Personal, $99.99 a year) | 8/10 | [excel.cloud.microsoft](https://excel.cloud.microsoft) | [Short](https://www.youtube.com/shorts/UUiHo96EM0M) |
 | 28 | **Concat** | CapCut Pro ($20 a month) | 6/10 | [jub0t/Concat](https://github.com/jub0t/Concat) | [Short](https://www.youtube.com/shorts/RURRsyr28Gw) |
 | 27 | **Zorin OS** | Windows 11 Home ($139) | 8/10 | [zorin.com/os/download](https://zorin.com/os/download/) | [Short](https://www.youtube.com/shorts/ONM_Y1RxhYg) |
 | 26 | **BiRefNet** | remove.bg (site closed Dec 1), Canva Pro ($18 a month) | 8/10 | [Background Removal Tool (free demo)](https://huggingface.co/spaces/not-lain/background-removal) | [Short](https://www.youtube.com/shorts/Q38gJwIESsk) |
