@@ -4,6 +4,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
+| 31 | **Minecraft Classic** | today's Minecraft (Java & Bedrock for PC, about $30) | 6/10 | [classic.minecraft.net](https://classic.minecraft.net) | [Short](https://www.youtube.com/shorts/gqmW1UfCuiU) |
 | 30 | **Photopea** | Photoshop (about $23 a month) | 8/10 | [photopea.com](https://www.photopea.com) | [Short](https://www.youtube.com/shorts/gLave-_CGc8) |
 | 29 | **Excel for the web** | desktop Excel (Microsoft 365 Personal, $99.99 a year) | 8/10 | [excel.cloud.microsoft](https://excel.cloud.microsoft) | [Short](https://www.youtube.com/shorts/UUiHo96EM0M) |
 | 28 | **Concat** | CapCut Pro ($20 a month) | 6/10 | [jub0t/Concat](https://github.com/jub0t/Concat) | [Short](https://www.youtube.com/shorts/RURRsyr28Gw) |
