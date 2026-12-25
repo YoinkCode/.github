@@ -4,6 +4,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
+| 33 | **Mindustry** | Factorio (about $35) | 8/10 | [anuke.itch.io/mindustry](https://anuke.itch.io/mindustry) | [Short](https://www.youtube.com/shorts/OKoZqdF73RM) |
 | 32 | **0 A.D.** | Age of Empires II: Definitive Edition (about $35 on Steam) | 7/10 | [play0ad.com](https://play0ad.com/download/) | [Short](https://www.youtube.com/shorts/u_s8x5roYEM) |
 | 31 | **Minecraft Classic** | today's Minecraft (Java & Bedrock for PC, about $30) | 6/10 | [classic.minecraft.net](https://classic.minecraft.net) | [Short](https://www.youtube.com/shorts/gqmW1UfCuiU) |
 | 30 | **Photopea** | Photoshop (about $23 a month) | 8/10 | [photopea.com](https://www.photopea.com) | [Short](https://www.youtube.com/shorts/gLave-_CGc8) |
