@@ -4,6 +4,7 @@ Cool things you should know about, rated out of Yoink. Every video, with its lin
 
 | # | Yoink | Replaces | Rating | Get it | Watch |
 |---|---|---|---|---|---|
+| 35 | **Luanti** | Minecraft (Java & Bedrock for PC, $29.99) | 7/10 | [luanti-org/luanti](https://github.com/luanti-org/luanti) | [Short](https://www.youtube.com/shorts/O-7SFD5ezYo) |
 | 34 | **Mindustry** | Factorio (about $35) | 8/10 | [anuke.itch.io/mindustry](https://anuke.itch.io/mindustry) | [Short](https://www.youtube.com/shorts/_EHUW-0b0FE) |
 | 33 | **Mindustry** | Factorio (about $35) | 8/10 | [anuke.itch.io/mindustry](https://anuke.itch.io/mindustry) | [Short](https://www.youtube.com/shorts/OKoZqdF73RM) |
 | 32 | **0 A.D.** | Age of Empires II: Definitive Edition (about $35 on Steam) | 7/10 | [play0ad.com](https://play0ad.com/download/) | [Short](https://www.youtube.com/shorts/u_s8x5roYEM) |
